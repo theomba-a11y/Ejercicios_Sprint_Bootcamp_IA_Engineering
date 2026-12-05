@@ -10,7 +10,7 @@ Primera entrega: **sprints 1 y 2**. Incluye **70 ejercicios en 16 notebooks de J
 | [02: colecciones, funciones y objetos](01_Python_IA_Generativa/Sprint_02/README.md) | 38 | 7 | 6 |
 | **Total** | **70** | **16** | **12** |
 
-Los sprints 3 y 4 y los ejercicios reservados no forman parte de esta entrega.
+Este repositorio público contiene los sprints 1 y 2 y las prácticas indicadas más abajo. Los sprints 3 y 4 se gestionan por separado; sus archivos no forman parte de este repositorio ni de su historial. Los ejercicios reservados permanecen en local.
 
 ## Cómo revisar los notebooks
 

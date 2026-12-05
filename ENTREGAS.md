@@ -11,10 +11,12 @@ Esta entrega contiene 70 ejercicios en 16 notebooks completos. Fecha de la entre
 
 El commit y su fecha real pueden consultarse en el [historial de esta entrega](https://github.com/theomba-a11y/Ejercicios_Sprint_Bootcamp_IA_Engineering/commits/main/01_Python_IA_Generativa).
 
-## Pendiente de publicar
+## Fuera de la entrega pública
 
-- Sprints 3 y 4: 71 ejercicios preparados localmente, todavía fuera de este repositorio remoto.
-- Reserva de los sprints 1 a 4: 24 ejercicios resueltos, 6 por sprint, conservados aparte.
+- Los sprints 3 y 4 se gestionan en un repositorio privado separado.
+- Reserva de los sprints 1 y 2: 12 ejercicios terminados, seis por sprint, conservados en local.
+
+El historial público conserva los commits anteriores de estas prácticas. La separación de repositorios del 2026-12-05 mantiene los archivos de los sprints 3 y 4 fuera del historial público.
 
 La preparación local y la publicación son estados diferentes. El registro local del curso conserva el commit, la fecha de verificación y los archivos comprobados de cada subida.
 
